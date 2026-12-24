@@ -24,11 +24,11 @@ use std::process::Command;
 include!(concat!(env!("OUT_DIR"), "/model_bindings.rs"));
 
 const HEARTMULA_GENERATE_ONLY_ENV: &str = "MAOLAN_HEARTMULA_GENERATE_ONLY";
-const HEARTMULA_HAPPY_NEW_YEAR_REPO_ID: &str = "maolandaw/HeartMuLa-happy-new-year-burn";
+const HEARTMULA_HAPPY_NEW_YEAR_REPO_ID: &str = "maolandaw/HeartMuLa-happy-new-year";
 const HEARTMULA_RL_REPO_ID: &str = "maolandaw/HeartMuLa-RL-oss-3B-20260123";
-const HEARTCODEC_REPO_ID: &str = "maolandaw/HeartCodec-oss-20260123-burn";
-const ACESTEP_REPO_ID: &str = "maolandaw/ACE-Step-1.5-burn";
-const ACESTEP_SFT_REPO_ID: &str = "maolandaw/ACE-Step-1.5-sft-burn";
+const HEARTCODEC_REPO_ID: &str = "maolandaw/HeartCodec-oss-20260123";
+const ACESTEP_REPO_ID: &str = "maolandaw/ACE-Step-1.5";
+const ACESTEP_SFT_REPO_ID: &str = "maolandaw/ACE-Step-1.5-sft";
 const HEARTMULA_TOKENIZER_REL: &str = "tokenizer.json";
 const HEARTMULA_GEN_CONFIG_REL: &str = "gen_config.json";
 
