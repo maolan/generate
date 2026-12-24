@@ -124,8 +124,8 @@ Weights are converted offline from the official safetensors checkpoints into
 BurnPack files by the companion model repository:
 
 ```bash
-git clone https://huggingface.co/maolandaw/ACE-Step-1.5-burn
-cd ACE-Step-1.5-burn
+git clone https://huggingface.co/maolandaw/ACE-Step-1.5
+cd ACE-Step-1.5
 bin/convert_acestep.sh /path/to/out
 ```
 
@@ -161,9 +161,9 @@ single dummy token, and generation is instrumental only.
 By default the CLI resolves model files through `hf-hub`. The current expected
 repositories are:
 
-- `maolandaw/HeartMuLa-happy-new-year-burn`
+- `maolandaw/HeartMuLa-happy-new-year`
 - `maolandaw/HeartMuLa-RL-oss-3B-20260123`
-- `maolandaw/HeartCodec-oss-20260123-burn`
+- `maolandaw/HeartCodec-oss-20260123`
 
 The HeartMuLa repository is expected to provide:
 
