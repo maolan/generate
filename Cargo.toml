@@ -1,6 +1,6 @@
 [package]
 name = "maolan-generate"
-version = "0.0.25"
+version = "0.0.26"
 edition = "2024"
 description = "Generate music using Maolan and AI"
 readme = "README.md"
@@ -9,7 +9,6 @@ repository = "https://github.com/maolan/generate"
 license = "BSD-2-Clause"
 keywords = ["ai", "audio", "generate"]
 categories = ["multimedia::audio"]
-build = "build.rs"
 publish = true
 default-run = "maolan-generate"
 
@@ -46,7 +45,7 @@ vulkan-loader = "*"
 default = []
 
 [dependencies]
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 base64 = "0.23.1"
 burn = { version = "0.22.1", default-features = false, features = ["flex", "std", "wgpu"] }
 burn-store = { version = "0.22.1", default-features = false, features = ["memmap", "std"] }
@@ -54,18 +53,15 @@ half = "2.7.1"
 huggingface-hub = { package = "hf-hub", version = "1.0", default-features = false, features = ["blocking"] }
 maolan-llama = { version = "0.0.4", default-features = false, features = ["import", "llama3"] }
 midly = "0.5.3"
-oxideav-basic = "0.0.13"
-oxideav-core = "0.1.43"
-rand = { version = "0.10.4", features = ["std_rng"] }
+oxideav-basic = "0.0.15"
+oxideav-core = "0.3.0"
+rand = { version = "0.10.5", features = ["std_rng"] }
 rayon = "1.12.0"
 safetensors = "0.8.0"
 sentencepiece-rust = "0.1.1"
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
-tokie = "0.2.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokie = "0.2.1"
 
 [dev-dependencies]
 tempfile = "3"
-
-[build-dependencies]
-anyhow = "1.0.104"

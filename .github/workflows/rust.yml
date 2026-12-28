@@ -73,9 +73,6 @@ jobs:
       - name: Check formatting
         run: cargo fmt --check
 
-      - name: Build
-        run: cargo build --workspace
-
       - name: Run Clippy
         run: cargo clippy --all-targets -- -D warnings
 
@@ -108,7 +105,11 @@ jobs:
           prepare: |
             pkg install -y rust pkgconf vulkan-loader
           run: |
+            echo "=== Checking formating ==="
+            cargo fmt --check
+            echo "=== Checking clippy ==="
             cargo clippy --all-targets -- -D warnings
+            echo "=== Running tests ==="
             cargo test --all-targets
 
   lint-and-test-openbsd:
@@ -135,9 +136,13 @@ jobs:
           copyback: true
           cache-after-prepare: true
           prepare: |
-            pkg_add -I rust rust-clippy pkgconf vulkan-loader
+            pkg_add -I rust rust-clippy rust-rustfmt pkgconf vulkan-loader
           run: |
+            echo "=== Checking formating ==="
+            cargo fmt --check
+            echo "=== Checking clippy ==="
             cargo clippy --all-targets -- -D warnings
+            echo "=== Running tests ==="
             cargo test --all-targets
 
   build-release-ubuntu:
